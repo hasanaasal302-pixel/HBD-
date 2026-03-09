@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Afiaa Jan 💋🫀</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* The Glassmorphism Card */
+        .card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 50px 70px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            z-index: 10;
+            transform: scale(0);
+            animation: popIn 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #ff4b82;
+            font-size: 3.5rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(255, 75, 130, 0.2);
+        }
+
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            color: #d81b60;
+            font-size: 5rem;
+            margin: 10px 0;
+            letter-spacing: 2px;
+        }
+
+        p {
+            color: #555;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        .heart-btn {
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #ff4b82;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-family: 'Poppins', sans-serif;
+            cursor: pointer;
+            box-shadow: 0 8px 15px rgba(255, 75, 130, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .heart-btn:hover {
+            background: #d81b60;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 20px rgba(255, 75, 130, 0.4);
+        }
+
+        /* Card Animation */
+        @keyframes popIn {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Floating Hearts Background */
+        .floating-hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -10%;
+            font-size: 2rem;
+            animation: floatUp linear infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* Individual heart timings and positions */
+        .heart:nth-child(1) { left: 10%; animation-duration: 8s; animation-delay: 0s; font-size: 1.5rem; }
+        .heart:nth-child(2) { left: 30%; animation-duration: 12s; animation-delay: 2s; font-size: 2.5rem; }
+        .heart:nth-child(3) { left: 50%; animation-duration: 10s; animation-delay: 4s; font-size: 2rem; }
+        .heart:nth-child(4) { left: 70%; animation-duration: 14s; animation-delay: 1s; font-size: 1.8rem; }
+        .heart:nth-child(5) { left: 90%; animation-duration: 9s; animation-delay: 3s; font-size: 2.2rem; }
+        .heart:nth-child(6) { left: 20%; animation-duration: 11s; animation-delay: 5s; font-size: 1.2rem; }
+        .heart:nth-child(7) { left: 80%; animation-duration: 13s; animation-delay: 0.5s; font-size: 2.8rem; }
+    </style>
+</head>
+<body>
+
+    <div class="floating-hearts">
+        <div class="heart">💖</div>
+        <div class="heart">💋</div>
+        <div class="heart">🫀</div>
+        <div class="heart">✨</div>
+        <div class="heart">💖</div>
+        <div class="heart">💋</div>
+        <div class="heart">🫀</div>
+    </div>
+
+    <div class="card">
+        <h1>Happy Birthday</h1>
+        <h2>Afiaa Jan 💋🫀</h2>
+        <p>Wishing you a universe of love, joy, and the prettiest things in life.<br> May your special day be just as gorgeous as you are!</p>
+        <button class="heart-btn" onclick="alert('Sending you all my love today and always! ❤️')">Click for a Surprise</button>
+    </div>
+
+</body>
+</html>
